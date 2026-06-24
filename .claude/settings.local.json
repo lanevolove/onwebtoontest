@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Firwcrawl__firecrawl_search",
+      "WebFetch(domain:pxplus.io)",
+      "WebFetch(domain:www.snaptoonwarehouse.com)",
+      "WebFetch(domain:dontdraw.com)",
+      "WebFetch(domain:www.acon3d.com)",
+      "WebFetch(domain:dicktionary.tistory.com)",
+      "WebFetch(domain:w-seon.tistory.com)",
+      "mcp__claude_ai_Firwcrawl__firecrawl_scrape"
+    ]
+  }
+}
